@@ -11,7 +11,7 @@ catalogs:
       version: 8.1.1
     '@changesets/assemble-release-plan':
       specifier: ^7.0.0
-      version: 7.0.0
+      version: 7.1.0
     '@changesets/cli':
       specifier: ^3.0.3
       version: 3.0.3
@@ -145,7 +145,7 @@ importers:
         version: 8.1.1
       '@changesets/assemble-release-plan':
         specifier: 'catalog:'
-        version: 7.0.0
+        version: 7.1.0
       '@changesets/config':
         specifier: 'catalog:'
         version: 4.0.1
@@ -471,8 +471,8 @@ packages:
     resolution: {integrity: sha512-nk2Hbq3M9NeHMdaIRBDvawKrQJzXB9sGyBUE5yWnIKtvdcNCPj75zBekJYr0gTT2ecJH3eFeTrc8eisPImcv0Q==}
     engines: {node: ^22.11 || ^24 || >=26}
 
-  '@changesets/assemble-release-plan@7.0.0':
-    resolution: {integrity: sha512-oEW8BxdA604kGGtDSCiHr5w9Tv4UWe9I2k61IBNZzCOE1kbYaJj4v+lFQNgcEZFkUc2pV/+hASErGDvpJOZCTg==}
+  '@changesets/assemble-release-plan@7.1.0':
+    resolution: {integrity: sha512-n76HJimMhHsB2ILp4yom0teNOtBBhU1qu5z/ni0+TdB52Ogkh1i1xnBfGPQv2Kd3b6TrPfvzg1M+Wg8Sdh7AgA==}
     engines: {node: ^22.11 || ^24 || >=26}
 
   '@changesets/changelog-git@1.0.0':
@@ -500,6 +500,10 @@ packages:
     resolution: {integrity: sha512-ji/t5wFA1zREKXRUePE6Qi+Qu2UgxCeSSGQrphezwvQZrp49B7sJ+8+wvM0tA7zPeSxYKCojDy3WWgrl+s+awg==}
     engines: {node: ^22.11 || ^24 || >=26}
 
+  '@changesets/get-dependents-graph@3.0.1':
+    resolution: {integrity: sha512-aQRU6496Fr+oqs1YuPUvCI8IxLksbsNuPCil6D3KyObYNiDh1TH9vGde3KZw+rfseLEJcmFlx6UsOcxi4ZUx2w==}
+    engines: {node: ^22.11 || ^24 || >=26}
+
   '@changesets/git@4.0.1':
     resolution: {integrity: sha512-6vWpIAC4LkpmlqaIu37ViT5enyd9+uBwAiGqCGhASvkSHBgx4PrtTGXWTMFYpDmZbjgyonyVgMciPrW4MqtJsA==}
     engines: {node: ^22.11 || ^24 || >=26}
@@ -518,6 +522,10 @@ packages:
 
   '@changesets/should-skip-package@1.0.0':
     resolution: {integrity: sha512-pwqoJmbONn1XgXmZXPEExgAaT+HdZLjALFTDgIm+PnS5KeO2nLtzA2/Q+4aMFY14kFMuXKG30MObhvDzWgzDgg==}
+    engines: {node: ^22.11 || ^24 || >=26}
+
+  '@changesets/should-skip-package@1.0.1':
+    resolution: {integrity: sha512-dWyV0BrdwMYEhUYOa/qqjiXak/G/YKNJJj9bJQXFW9mwar0edWf/IZUmNpFqjKB/lEopbepvrQkXdR6Gx0jgWw==}
     engines: {node: ^22.11 || ^24 || >=26}
 
   '@changesets/types@7.1.0':
@@ -2226,11 +2234,11 @@ snapshots:
       jsonc-parser: 3.3.1
       semver: 7.8.5
 
-  '@changesets/assemble-release-plan@7.0.0':
+  '@changesets/assemble-release-plan@7.1.0':
     dependencies:
       '@changesets/errors': 1.0.0
-      '@changesets/get-dependents-graph': 3.0.0
-      '@changesets/should-skip-package': 1.0.0
+      '@changesets/get-dependents-graph': 3.0.1
+      '@changesets/should-skip-package': 1.0.1
       '@changesets/types': 7.1.0
       semver: 7.8.5
 
@@ -2241,7 +2249,7 @@ snapshots:
   '@changesets/cli@3.0.3':
     dependencies:
       '@changesets/apply-release-plan': 8.1.1
-      '@changesets/assemble-release-plan': 7.0.0
+      '@changesets/assemble-release-plan': 7.1.0
       '@changesets/changelog-git': 1.0.0
       '@changesets/config': 4.0.1
       '@changesets/errors': 1.0.0
@@ -2282,6 +2290,11 @@ snapshots:
       '@changesets/types': 7.1.0
       semver: 7.8.5
 
+  '@changesets/get-dependents-graph@3.0.1':
+    dependencies:
+      '@changesets/types': 7.1.0
+      semver: 7.8.5
+
   '@changesets/git@4.0.1':
     dependencies:
       '@changesets/errors': 1.0.0
@@ -2308,6 +2321,10 @@ snapshots:
       '@changesets/types': 7.1.0
 
   '@changesets/should-skip-package@1.0.0':
+    dependencies:
+      '@changesets/types': 7.1.0
+
+  '@changesets/should-skip-package@1.0.1':
     dependencies:
       '@changesets/types': 7.1.0
 
