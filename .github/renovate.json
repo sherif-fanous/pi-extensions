@@ -9,6 +9,11 @@
     {
       "groupName": "Pi",
       "matchPackageNames": ["@earendil-works/**"]
+    },
+    {
+      "automerge": true,
+      "matchPackageNames": ["@changesets/**"],
+      "matchUpdateTypes": ["minor", "patch"]
     }
   ]
 }
