@@ -107,6 +107,7 @@ export function createFakePi(overrides: FakePiOverrides = {}): FakePi {
       appendedEntries.push({ customType, data });
       appendEntry?.(customType, data);
     },
+    appendUsage: () => undefined,
     events: { emit: () => undefined, on: () => () => undefined },
     exec: (command) =>
       Promise.reject(new Error(`pi.exec("${command}") is not faked.`)),
