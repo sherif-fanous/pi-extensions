@@ -116,6 +116,7 @@ export function createFakePi(overrides: FakePiOverrides = {}): FakePi {
     getCommands: () => [],
     getFlag: () => undefined,
     getMcpServers: () => [],
+    getPendingNamespaces: () => [],
     getSessionName: () => undefined,
     getSettings: () => ({}),
     getThinkingLevel: () => "off",
@@ -144,6 +145,7 @@ export function createFakePi(overrides: FakePiOverrides = {}): FakePi {
     registerMarkdownTransformer: () => undefined,
     registerMcpServer: () => undefined,
     registerMessageRenderer: () => undefined,
+    registerPendingNamespace: () => undefined,
     registerProvider: () => undefined,
     registerShortcut: (shortcut, options) => {
       shortcuts.set(shortcut, options);
